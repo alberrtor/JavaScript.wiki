@@ -35,6 +35,8 @@
     instrucción
  } 
 -For (se sabe cuántas veces se repite).
+
 -While(si la condición es verdadera se ejecutan las instrucciones, si es falso, no se ejecuta). 
+
 -Do-while (ejecuta la instrucción y termina hasta que se cumpla la condición).
 
