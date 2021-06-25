@@ -1,9 +1,9 @@
-Introducción:
+1. Introducción:
 
 JavaScript revolucionó el desarrollo de páginas web.
 JavaScript ayuda a las aplicaciones a ser más dinámicas. 
 
-Conceptos básicos:
+2. Conceptos básicos:
 
 JavaScript es un lenguaje interpretado.
 JavaScript es un lenguaje débilmente y dinámicamente tipado.
@@ -24,3 +24,17 @@ Partes del ciclo for: instrucción inicial, condición, instrucción después de
 Undefined: asigna una variable cuando no tiene valor. 
 Null: inidca la ausencia de valor. 
 NaN: representa lo que algo no es un número. 
+
+3. Fundamentos de funciones:
+
+Las funciones reciben argumentos como entrada de datos y retornan un resultado como salida. (function).
+El scope o alcance es una colección de funciones, variables y objetos que están al alcance en un punto del código. 
+Tipos de scope o alcance: Scope global, Scope local. 
+Scope loca: función y bloque. 
+Un parámetro tiene que ser llenado cuando se manda a llamar una función.
+Los argumentos llenan los parámetros. 
+Los parámetros no tienen un tipo definido. Al llamar la función no se revisa la cantidad de parámetros enviados.
+Un argumento puede ser enviado como valor o como referencia. Como referencia cuando el parámetro apunta a la misma dirección que el argumento original. Como valor cuando se envía una copia del argumento original.  
+Una función pura es aquella que no produce efectos secundarios. 
+First class objects: cuando un tipo de dato puede ser asignado a una variable, retornado o enviado como argumento. Debe ser posible retornarlo, asignar a una variable, enviarlo como argumento. 
+Hoisting: cuando las funciones y las variables pueden ser usadas antes de ser declaradas.
