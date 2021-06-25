@@ -27,10 +27,11 @@
  8. Menor o igual que <=
 
 -Operadores lógicos:
- && AND
- || OR
- ! NOT (negación)
- ?? fusión de nulos
+ 1. && AND
+ 2. || OR 
+ 3. ! NOT (negación)
+ 4. ?? fusión de nulos
+
 -If(condición){
     instrucción
  } 
