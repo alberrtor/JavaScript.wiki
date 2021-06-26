@@ -1,4 +1,4 @@
-= = = = 1. Introducción
+1. Introducción
 -Java ayuda a las plicaciones a ser más dinámicas.
 
 -Entornos de ejecución: Lugar a ejecutar el programa.
