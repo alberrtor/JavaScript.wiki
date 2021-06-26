@@ -3,7 +3,7 @@
 JavaScript revolucionó el desarrollo de páginas web.
 JavaScript ayuda a las aplicaciones a ser más dinámicas. 
 
-2. Conceptos básicos:
+**# 2. Conceptos básicos:**
 
 JavaScript es un lenguaje interpretado.
 JavaScript es un lenguaje débilmente y dinámicamente tipado.
@@ -25,7 +25,7 @@ Undefined: asigna una variable cuando no tiene valor.
 Null: inidca la ausencia de valor. 
 NaN: representa lo que algo no es un número. 
 
-3. Fundamentos de funciones:
+**# 3. Fundamentos de funciones:**
 
 Las funciones reciben argumentos como entrada de datos y retornan un resultado como salida. (function).
 El scope o alcance es una colección de funciones, variables y objetos que están al alcance en un punto del código. 
@@ -38,3 +38,13 @@ Un argumento puede ser enviado como valor o como referencia. Como referencia cua
 Una función pura es aquella que no produce efectos secundarios. 
 First class objects: cuando un tipo de dato puede ser asignado a una variable, retornado o enviado como argumento. Debe ser posible retornarlo, asignar a una variable, enviarlo como argumento. 
 Hoisting: cuando las funciones y las variables pueden ser usadas antes de ser declaradas.
+
+**# 4. Arreglos:**
+
+Un arreglo es una colección de datos almacenados en una misma estructura. 
+Un arreglo puede almacenar cualquier tipo de dato.
+ForEach: método para recorrer un arreglo. 
+Map: genera un nuevo arreglo después de aplicar una operación de modificación para cada elemento de la colección original. 
+Filter: sirve para quitar elementos aplicando una condición. 
+Reduce: permite aplicar una operación de reducción a un arreglo, y poder reducirlo a un solo valor. 
+Spread sintax: iterable de manera individual. 
