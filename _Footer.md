@@ -1,3 +1,8 @@
+1. Introducción
+-Java ayuda a las plicaciones a ser más dinámicas.
+
+-Entornos de ejecución: Lugar a ejecutar el programa.
+
 2. Conceptos básicos
 
 -JavaScript es un lenguaje interpretado. Para ejecutar el código se necesita otro programa el cual se le llama interprete, este lee cada línea en el momento en que se ejecuta el programa, justo en ese momento (ejecución) inicia la lectura e interpretación.
