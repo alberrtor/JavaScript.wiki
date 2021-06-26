@@ -1,4 +1,4 @@
-1. Introducción:
+**# 1. Introducción:**
 
 JavaScript revolucionó el desarrollo de páginas web.
 JavaScript ayuda a las aplicaciones a ser más dinámicas. 
