@@ -10,7 +10,7 @@
 **3. Fundamentos de funciones**
 
 
-**4. Arreglos **
+**4. Arreglos**
 
 -Un arreglo es una colección de datos agrupados en una sola estructura.
 
@@ -30,6 +30,6 @@
 
 **5. Objetos y JSON**
 
-**6. El contexto **
+**6. El contexto**
 
 **7. Clases**
