@@ -1,50 +1,109 @@
 **# 1. Introducción:**
 
 JavaScript revolucionó el desarrollo de páginas web.
+
 JavaScript ayuda a las aplicaciones a ser más dinámicas. 
 
 **# 2. Conceptos básicos:**
 
 JavaScript es un lenguaje interpretado.
+
 JavaScript es un lenguaje débilmente y dinámicamente tipado.
+
 JavaScript distingue entre mayúsculas y minúsculas.
+
 Las variables son nombres que apuntan a un lugar de la memoria virtual y su valor puede cambiar. 
+
 Las variables son nombres que apuntan a un lugar de la memoria virtual y su valor nunca puede cambiar. 
+
 Operaciones aritméticas: +, -, *, /, %, librería "Math".
+
 Los tipos de datos son anotaciones que se agregan a la información de un programa para que el interprete o compilador use dicha información. 
+
 Datos primitivos: string (texto), number (números), boolean (true o false), undefined (ausencia de valor), symbol, null. 
+
 Cuando en un código interactúan dos tipos de datos distintos en una misma operación, JavaScript hace una conversión implícita llamada "Type coercion"
+
 Los operadores de comparación permiten formular expresiones booleanas que retornar true o false. 
+
 Operadores de comparación: == (igual), === (estrictamente igual), != (desigualdad), !== (desigualdad estricta), > (mayor que), < (menor que), >= (mayor o igual que), <= (menor o igual que).
+
 Los operadores lógicos permiten evaluar múltiples valores por su representación booleana.
+
 Operadores lógicos: && (AND), || (OR), ! (NOT), ?? (fusión de nulos).  
+
 Las condiciones se refiere a que un bloque de código se ejecute únicamente si un criterio se cumple. Una condición se declara usando la palabra reservada "if". Si la condición no se cumple se usa la palabra reservada "else if" o "else". 
+
 Los ciclos ayudan a ejecutar un mismo bloque de código muchas veces. Tipos de ciclo: for, while, do while. 
+
 Partes del ciclo for: instrucción inicial, condición, instrucción después de cada iteración.
+
 Undefined: asigna una variable cuando no tiene valor. 
+
 Null: inidca la ausencia de valor. 
+
 NaN: representa lo que algo no es un número. 
 
 **# 3. Fundamentos de funciones:**
 
 Las funciones reciben argumentos como entrada de datos y retornan un resultado como salida. (function).
+
 El scope o alcance es una colección de funciones, variables y objetos que están al alcance en un punto del código. 
+
 Tipos de scope o alcance: Scope global, Scope local. 
+
 Scope loca: función y bloque. 
+
 Un parámetro tiene que ser llenado cuando se manda a llamar una función.
+
 Los argumentos llenan los parámetros. 
+
 Los parámetros no tienen un tipo definido. Al llamar la función no se revisa la cantidad de parámetros enviados.
-Un argumento puede ser enviado como valor o como referencia. Como referencia cuando el parámetro apunta a la misma dirección que el argumento original. Como valor cuando se envía una copia del argumento original.  
+
+Un argumento puede ser enviado como valor o como referencia. Como referencia cuando el parámetro apunta a la misma dirección que el argumento original. 
+
+Como valor cuando se envía una copia del argumento original.  
+
 Una función pura es aquella que no produce efectos secundarios. 
+
 First class objects: cuando un tipo de dato puede ser asignado a una variable, retornado o enviado como argumento. Debe ser posible retornarlo, asignar a una variable, enviarlo como argumento. 
+
 Hoisting: cuando las funciones y las variables pueden ser usadas antes de ser declaradas.
 
 **# 4. Arreglos:**
 
 Un arreglo es una colección de datos almacenados en una misma estructura. 
+
 Un arreglo puede almacenar cualquier tipo de dato.
+
 ForEach: método para recorrer un arreglo. 
+
 Map: genera un nuevo arreglo después de aplicar una operación de modificación para cada elemento de la colección original. 
+
 Filter: sirve para quitar elementos aplicando una condición. 
+
 Reduce: permite aplicar una operación de reducción a un arreglo, y poder reducirlo a un solo valor. 
+
 Spread sintax: iterable de manera individual. 
+
+# **5. Objetos y JSON:**
+
+Declarar un objeto JSON: nombre de la propiedad, valor de la propiedad. No existe limite para la cantidad de propiedades. Para leer el valor se utiliza el nombre del objeto, seguido de un punto y luego el nombre de la propiedad. 
+
+Shorthand syntax: declarar propiedades y métodos en los objetos JSON. 
+
+Objetc.assing: duplicar objeto. 
+
+Destructuring assignment: asignar propiedades de un objeto a variables independientes. 
+
+Funciones constructoras: cuando se usa una función para crear objetos. 
+
+**# El contexto:**
+
+Valor que tiene la palabra reservada "this". 
+
+Arrow functions: el nombre de la función se adapta a la variable a la que fue asignada, las llaves pueden omitirse cuando la función es de una sola línea. 
+
+call y apply: asignan un valor para this y además ejecutan la función. 
+
+bind: permite asignar el valor de this sin que la función se ejecute. 
