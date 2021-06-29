@@ -107,3 +107,21 @@ Arrow functions: el nombre de la función se adapta a la variable a la que fue a
 call y apply: asignan un valor para this y además ejecutan la función. 
 
 bind: permite asignar el valor de this sin que la función se ejecute. 
+
+**# 7. Clases: **
+
+En JavaScrpit las clases no existen, sino los prototipos. 
+
+Las propiedades son asociaciones entre un nombre y un valor. 
+
+Un método es una función la cual es propiedad de un objeto. 
+
+Las propiedades y los métodos de una clase son públicos por defecto. 
+
+EL método constructor se ejecuta de manera automática cuando se instancia un nuevo objeto de una clase. 
+
+La herencia de clases permite que un objeto herede las propiedades de otro objeto. Se organiza como jerarquía. 
+
+La encapsulación consiste en hacer objetos eficiente y seguros ocultando los detalles que no son relevantes. 
+
+**# 8. Prototipos: **
