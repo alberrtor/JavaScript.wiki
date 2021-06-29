@@ -84,9 +84,9 @@ Filter: sirve para quitar elementos aplicando una condición.
 
 Reduce: permite aplicar una operación de reducción a un arreglo, y poder reducirlo a un solo valor. 
 
-Spread sintax: iterable de manera individual. 
+Spread sintax: iterable de manera individual.
 
-# **5. Objetos y JSON:**
+**# 5. Objetos y JSON:**
 
 Declarar un objeto JSON: nombre de la propiedad, valor de la propiedad. No existe limite para la cantidad de propiedades. Para leer el valor se utiliza el nombre del objeto, seguido de un punto y luego el nombre de la propiedad. 
 
