@@ -98,7 +98,7 @@ Destructuring assignment: asignar propiedades de un objeto a variables independi
 
 Funciones constructoras: cuando se usa una función para crear objetos. 
 
-**# El contexto:**
+**# 6. El contexto:**
 
 Valor que tiene la palabra reservada "this". 
 
