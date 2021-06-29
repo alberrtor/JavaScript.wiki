@@ -1,4 +1,4 @@
-1. Introducción
+**1. Introducción**
 
 -JavaScript ayuda a las aplicaciones va ser más dinámicas.
 
