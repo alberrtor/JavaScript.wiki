@@ -30,6 +30,22 @@
 
 **5. Objetos y JSON**
 
+-La programación orientada a objetos se basa en objetos que contienen datos y funciones.
+
+-Un objeto es una combinación propiedades que describen a ese objeto, junto con una serie de instrucciones que puede ejecutar el objeto, cada objeto almacena y modifica información.
+
+-Se trata de que cada objeto realice tareas pequeñas y así todo el trabajo de cada objeto cumplan con solucionar un problema grande.
+
+-Cada propiedad se separa con una coma.
+
 **6. El contexto**
 
+-This es un objeto global (Window).
+
+-Un el momento de la ejecución se le asigna el valor a this.
+
+-Solo si es una sola línea de código se pueden omitir las llaves y se crea un retorno implícito.
+
 **7. Clases**
+
+-Las clases no existen, son bases que no cambian la estructura del lenguaje, se usa para definir objetos: class nombre de la clase {}
