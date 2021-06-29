@@ -11,6 +11,7 @@
 
 
 **4. Arreglos **
+
 -Un arreglo es una colección de datos agrupados en una sola estructura.
 
 -{} contiene bloques, cada uno de ellos es un dato que forma parte del arreglo.
@@ -28,5 +29,7 @@
 -Definir un arreglo: let arreglo =[];
 
 **5. Objetos y JSON**
+
 **6. El contexto **
+
 **7. Clases**
