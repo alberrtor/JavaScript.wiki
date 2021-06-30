@@ -49,3 +49,14 @@
 **7. Clases**
 
 -Las clases no existen, son bases que no cambian la estructura del lenguaje, se usa para definir objetos: class nombre de la clase {}
+
+-Las propiedades se pueden asignar a this.
+
+-El método constructor ejecuta instrucciones de inicialización. Este método de ejecuta de manera inmediata.
+
+-Se hace una copia del padre y pasa al hijo y así sucesivamente, así como pasa con nosotros.
+
+-8. Prototipos
+
+-Cuando se crea un objeto de una función se usa new.
+-El prototipo chain o cadena, hace referencia al enlace que se crea entre prototipos que tienen su propio prototipo
