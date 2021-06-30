@@ -56,8 +56,15 @@
 
 -Se hace una copia del padre y pasa al hijo y así sucesivamente, así como pasa con nosotros.
 
-**-8. Prototipos**
+**8. Prototipos**
 
 -Cuando se crea un objeto de una función se usa new.
+
 -El prototipo chain o cadena, hace referencia al enlace que se crea entre prototipos que tienen su propio prototipo.
+
 -Cuando buscamos un método o una propiedad en un objeto, se buscará inicialmente en el objeto y luego en la cadena de prototipos.
+
+
+**9.  Programación asíncrona**
+
+**10. Funciones asíncronas (async | await)**
