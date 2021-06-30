@@ -127,3 +127,14 @@ La encapsulación consiste en hacer objetos eficiente y seguros ocultando los de
 **# 8. Prototipos: **
 
 Un prototipo es otro objeto que se utiliza como una fuente de propiedades alternativa.
+
+**# 9. Programación asíncrona:**
+
+Callback: función que se pasa como argumento a una operación asíncrona, con la expectativa de que dicha función sea ejecutada una vez que la operación termine. 
+
+Promesas: alternativa a la sintaxis de callbacks. Objeto que probablemente produzca un error en el futuro. 
+
+**# 10. Funciones asíncronas (async | await):**
+
+
+
