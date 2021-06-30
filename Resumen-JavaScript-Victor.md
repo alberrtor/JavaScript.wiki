@@ -136,5 +136,7 @@ Promesas: alternativa a la sintaxis de callbacks. Objeto que probablemente produ
 
 **# 10. Funciones asíncronas (async | await):**
 
+Async: la declaración de función async define una función asíncrona, la cual devuelve un objeto AsyncFunction . Es posible definir también funciones asíncronas a través de una expresión de función async.
 
+Await: la expresión await provoca que la ejecución de una función async sea pausada hasta que una Promise sea terminada o rechazada, y regresa a la ejecución de la función async después del término. Al regreso de la ejecución, el valor de la expresión await es la regresada por una promesa terminada.
 
