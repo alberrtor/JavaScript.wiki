@@ -125,3 +125,5 @@ La herencia de clases permite que un objeto herede las propiedades de otro objet
 La encapsulación consiste en hacer objetos eficiente y seguros ocultando los detalles que no son relevantes. 
 
 **# 8. Prototipos: **
+
+Un prototipo es otro objeto que se utiliza como una fuente de propiedades alternativa.
