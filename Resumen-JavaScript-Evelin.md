@@ -67,4 +67,36 @@
 
 **9.  Programación asíncrona**
 
+-Se puede indicar que algunas tareas pasen a segundo plano y esperen a su turno para ser reanudadas y ejecutadas.
+
+-En JavaScript solo puede ejecutar una tarea a la vez.
+
+-Cuando una tarea tarda demasiado se dice que bloquea las demás instrucciones.
+
+-Callbacks: es una función que pasa como argumento a una operación asíncrona, esta operación se ejecuta cuando la operación termina.
+
+-Callback Hell: funciones dentro de una función.
+
+-Catch permite saber si algo salió mal en la operación asíncrona.
+ 
+-Una promesa es un objeto que probablemente produzca un valor a futuro.
+
+-Estados de las promesas:
+
+Fullfiled: la promesa se completó con éxito.
+
+Rejected: la promesa no se completó con éxito.
+
+Pending: la operación no ha terminado.
+
+Settled: la promesa terminó, ya sea con éxito o error.
+
 **10. Funciones asíncronas (async | await)**
+
+-En las operaciones asíncronas no se sabe cuándo van a terminar, por lo que debe existir un mecanismo que nos informe sobre si una tarea vha sido completada o no.
+
+-Async -> hace modificaciones adecuadas para que una función síncrona retorne una promesa.
+
+-Await -> se escribe antes de la promesa. Evita tener que utilizar then o funciones asíncronas.
+
+-Manejar errores en promesas -> se pasa una función Val método catch para manejar el error.
