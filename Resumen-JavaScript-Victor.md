@@ -140,3 +140,18 @@ Async: la declaración de función async define una función asíncrona, la cual
 
 Await: la expresión await provoca que la ejecución de una función async sea pausada hasta que una Promise sea terminada o rechazada, y regresa a la ejecución de la función async después del término. Al regreso de la ejecución, el valor de la expresión await es la regresada por una promesa terminada.
 
+**# 11. Módulos:** 
+
+Los módulos son archivos que permiten compartir elementos de código con otros módulos. Son una estrategia para dividir el código que se desarrolla. Un módulo puede contener una clase o una biblioteca de funciones para un propósito específico.
+
+ReadOnly imports: el modificador readonly indica que la asignación del valor se puede realizar en la propia declaración del campo, o bien, en un constructor de la misma clase. Una vez que el constructor de la clase finaliza, no se puede cambiar.
+
+**# 12. Generadores e iteradores:**
+
+Iteradores: un iterador se refiere al objeto que permite al programador recorrer un contenedor, particularmente listas, .​​​Varios tipos de iteradores se suministran frecuentemente a través de una interfaz del contenedor. La interfaz y la semántica de un determinado iterador suelen ser fijas.
+
+Generadores: un generador es una función especial en JavaScript que puede pausar su ejecución y retomarla en un punto arbitrario.
+
+Se suele usar el “return vacío” dentro de una “función Generadora” para evitar escribir condicionales extra para terminar el código (y que el código quede más legible); por ejemplo, escribir un “return” dentro de un bucle que esté dentro de la función para que termine a la vez el bucle (hace de “break”) y a la función.
+
+Los símbolos son un nuevo primitivo del lenguaje. Los símbolos son únicos. 
