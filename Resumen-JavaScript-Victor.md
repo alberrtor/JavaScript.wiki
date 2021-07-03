@@ -155,3 +155,9 @@ Generadores: un generador es una función especial en JavaScript que puede pausa
 Se suele usar el “return vacío” dentro de una “función Generadora” para evitar escribir condicionales extra para terminar el código (y que el código quede más legible); por ejemplo, escribir un “return” dentro de un bucle que esté dentro de la función para que termine a la vez el bucle (hace de “break”) y a la función.
 
 Los símbolos son un nuevo primitivo del lenguaje. Los símbolos son únicos. 
+
+**# 13. Cadenas a fondo: **
+
+En términos técnicos, las cadenas según la definición del lenguaje, son secuencias ordenadas de 0 más valores unsigned int de 16bits, usados principalmente para representar texto.
+
+En JavaScript, a diferencia de otros lenguajes, no existe un tipo de dato para los caracteres que conforman una cadena, por lo que, sin importar si tu cadena está compuesta de 1 o varios elementos siempre serán una cadena.
