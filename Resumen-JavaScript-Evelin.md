@@ -101,13 +101,13 @@ Settled: la promesa terminó, ya sea con éxito o error.
 
 -Manejar errores en promesas -> se pasa una función Val método catch para manejar el error.
 
-11. Módulos
+**11. Módulos**
 
 -Los módulos son archivos que nos permiten compartir elementos de código con otros módulos, podemos compartir clases, elementos, variables, funciones, etc.
 
 -Readonly: es una característica de los elementos que no pueden modificar su valor, solo se puede leer la información que llevan.
 
-12. Generadores e iteradores
+**12. Generadores e iteradores**
 
 -Iterar sobre un rango se datos. Es cualquier objeto que implementa el protocolo de iterador.
 
