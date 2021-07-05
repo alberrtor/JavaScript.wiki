@@ -112,3 +112,7 @@ Settled: la promesa terminó, ya sea con éxito o error.
 -Iterar sobre un rango se datos. Es cualquier objeto que implementa el protocolo de iterador.
 
 -Done: es un booleano que indica si el iterador ha terminado de producir valores, cuando es verdadero significa que el iterado se ha completado, producirá más información si es falso y podemos continuar con la iteración.
+
+**13. Cadenas a fondo**
+
+-Son representadas en forma de texto
