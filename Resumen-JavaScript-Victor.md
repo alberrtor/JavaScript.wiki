@@ -161,3 +161,10 @@ Los símbolos son un nuevo primitivo del lenguaje. Los símbolos son únicos.
 En términos técnicos, las cadenas según la definición del lenguaje, son secuencias ordenadas de 0 más valores unsigned int de 16bits, usados principalmente para representar texto.
 
 En JavaScript, a diferencia de otros lenguajes, no existe un tipo de dato para los caracteres que conforman una cadena, por lo que, sin importar si tu cadena está compuesta de 1 o varios elementos siempre serán una cadena.
+
+Unicode es una codificación de caracteres de 16 bits que soporta la mayoría de los idiomas del mundo.
+
+**# 14. Expresiones regulares: **
+
+Las expresiones regulares son patrones que se utilizan para hacer coincidir combinaciones de caracteres en cadenas. En JavaScript, las expresiones regulares también son objetos.
+
