@@ -115,8 +115,10 @@ Settled: la promesa terminó, ya sea con éxito o error.
 
 **13. Cadenas a fondo**
 
--Son representadas en forma de texto
+-Son representadas en forma de texto.
+
 -En JavaScript no existe un tipo de dato para los caracteres que conforman una cadena, sin importar si la cadena es de 1 o varios elementos siempre será una cadena.
+
 -Las cadenas son inmutables: todas las operaciones que se hagan sobre una cadena generarán nuevas cadenas en lugar de modificar la original.
 
 **14. Expresiones regulares**
