@@ -122,3 +122,9 @@ Settled: la promesa terminó, ya sea con éxito o error.
 -Las cadenas son inmutables: todas las operaciones que se hagan sobre una cadena generarán nuevas cadenas en lugar de modificar la original.
 
 **14. Expresiones regulares**
+
+-Las expresiones regulares nos permiten trabajar con patrones regulares de búsqueda sobre texto, esto nos permite validar que una cadena cumpla con el formato específico para hacer búsquedas más avanzadas basadas en patrones.
+
+-Puede crearse encerrando en los delimitadores // o utilizando el constructor recuerdo para insaciar una nueva expresión regular.
+
+-Una expresión regular básica se ve como cualquier cadena encerrada entre dos diagonales.
